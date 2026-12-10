@@ -37,7 +37,7 @@ O sistema combina uma interface web com um backend desenvolvido em C, permitindo
 
 <sub>DESENVOLVIDO COM CARINHO POR</sub>
 
-**Daniela Yukari & Sarah Frossard**
+**Sarah Frossard & Daniela Yukari**
 
 <sub>26 de novembro de 2026</sub>
 
